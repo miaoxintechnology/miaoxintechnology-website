@@ -147,7 +147,7 @@ blockquote { margin: 0; }
   gap: 12px;
 }
 .logo svg { display: block; }
-.logo-cat { height: 42px; width: auto; }
+.logo-cat { height: 38px; width: auto; }
 .logo-cn { height: 30px; width: auto; }
 .logo-en { height: 28px; width: auto; margin-left: 2px; }
 
@@ -1080,7 +1080,7 @@ html::-webkit-scrollbar {
 @media (max-width: 760px) {
   .header-inner { padding: 6px 0; }
 
-  .logo-cat { height: 30px; }
+  .logo-cat { height: 27px; }
   .logo-cn { height: 24px; }
   .logo-en { height: 21px; }
 
@@ -1109,7 +1109,7 @@ html::-webkit-scrollbar {
 }
 
 @media (max-width: 420px) {
-  .logo-cat { height: 30px; }
+  .logo-cat { height: 27px; }
   .logo-cn { height: 23px; }
   .logo-en { height: 20px; }
   .logo { gap: 8px; }
@@ -1119,7 +1119,7 @@ html::-webkit-scrollbar {
 }
 
 @media (max-width: 360px) {
-  .logo-cat { height: 26px; }
+  .logo-cat { height: 23px; }
   .logo-cn { height: 21px; }
   .logo-en { height: 18px; }
   .hero h1 { font-size: 2.1rem; }
