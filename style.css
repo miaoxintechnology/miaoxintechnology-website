@@ -138,7 +138,7 @@ blockquote { margin: 0; }
   display: flex;
   align-items: center;
   gap: 2rem;
-  padding: 12px 0;
+  padding: 8px 0;
 }
 
 .logo {
@@ -1045,7 +1045,7 @@ html::-webkit-scrollbar {
 
 @media (max-width: 940px) {
   .menu-btn { display: flex; }
-  .header-inner { gap: 1rem; padding: 10px 0; }
+  .header-inner { gap: 1rem; padding: 8px 0; }
 
   .nav {
     position: absolute;
@@ -1078,7 +1078,7 @@ html::-webkit-scrollbar {
 }
 
 @media (max-width: 760px) {
-  .header-inner { padding: 8px 0; }
+  .header-inner { padding: 6px 0; }
 
   .logo-cat { height: 34px; }
   .logo-cn { height: 24px; }
