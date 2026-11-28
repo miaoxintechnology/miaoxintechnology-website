@@ -1344,91 +1344,7 @@ c13 33 31 94 41 135 40 170 211 393 352 460 35 17 79 40 96 51 22 14 72 27
 
     <section class="project-section alt">
       <div class="wrap">
-        <p class="label">04 / 收录标准</p>
-        <h2>不追求完美，<br />但有三条底线。</h2>
-        <div class="project-cards">
-          <article class="project-card"><h3>能正常打开</h3><p>至少有一个 HTML 文件，打开即用；依赖资源放在同一目录或 assets/ 下并说明。</p></article>
-          <article class="project-card"><h3>免费可用</h3><p>无需登录、注册、付费或订阅，核心功能不藏在付费墙后面。</p></article>
-          <article class="project-card"><h3>有交互</h3><p>支持拖动、调参、开关、暂停/复位中的至少一种，而不是纯视频播放。</p></article>
-          <article class="project-card"><h3>物理正确</h3><p>公式、方向、单位和标注经得起检查；有简化假设需在页面或 README 里注明。</p></article>
-          <article class="project-card"><h3>有中文说明</h3><p>课件目录里要有中文 README.md，写明知识点、适用年级、操作方法和版权说明。</p></article>
-          <article class="project-card"><h3>有开放许可</h3><p>使用 MIT、CC BY-SA 4.0 或类似开源许可；不接受来源不明或反编译自 Flash 的素材。</p></article>
-        </div>
-        <p class="project-intro" style="margin-top: 22px;">如果使用了 AI 辅助，公式、方向、单位与文案需要由提交者本人逐项核对后再提交。</p>
-      </div>
-    </section>
-
-    <section class="project-section">
-      <div class="wrap">
-        <p class="label">05 / 仓库与索引</p>
-        <h2>扁平收录，索引驱动。</h2>
-        <p class="project-intro">项目不强制统一代码结构，每个课件放在自己的目录里，目录名使用“课件名(作者)”格式。索引由 GitHub Actions 自动生成，不需要手动修改。</p>
-        <pre class="project-code">junior_high/&lt;主题&gt;/&lt;课件名&gt;(&lt;作者&gt;)/
-├─ demo.html
-├─ README.md
-├─ LICENSE
-└─ assets/
-senior_high/&lt;主题&gt;/&lt;课件名&gt;(&lt;作者&gt;)/
-└─ ...
-index/
-├─ catalog.json   # 全库索引
-└─ catalog.md     # 人类可读目录</pre>
-        <ul class="project-list">
-          <li>任何一次推送到 main，都会自动重新扫描两个学段目录并更新索引。</li>
-          <li>PR 里不需要附带 index/ 的改动，合并后会自动覆盖成正确结果。</li>
-          <li>目录名不合规、缺 README 或 LICENSE 时会有警告，方便贡献者补齐。</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="project-section alt">
-      <div class="wrap">
-        <p class="label">06 / 怎么使用</p>
-        <h2>老师打开就能用，<br />学生也能直接看。</h2>
-        <div class="project-cards">
-          <article class="project-card"><h3>在线浏览</h3><p>通过 GitHub Pages 按学段和知识点浏览课件目录，点开即可运行。</p></article>
-          <article class="project-card"><h3>离线使用</h3><p>从 GitHub Releases 下载按学期或分类打包的 ZIP，解压后双击 HTML。</p></article>
-          <article class="project-card"><h3>单个课件</h3><p>进入课件目录，下载 HTML 和 assets/ 放到同一位置，双击打开。</p></article>
-        </div>
-        <p class="project-intro" style="margin-top: 22px;">使用前建议先看课件目录里的 README.md，里面会写明知识点、操作方法、简化假设和许可信息。</p>
-      </div>
-    </section>
-
-    <section class="project-section">
-      <div class="wrap">
-        <p class="label">07 / 怎么参与</p>
-        <h2>不熟悉 GitHub 也没关系，<br />可以从浏览器开始。</h2>
-        <ol class="project-steps">
-          <li>Fork 仓库到自己的 GitHub 账号。</li>
-          <li>在 junior_high/&lt;主题&gt;/ 或 senior_high/&lt;主题&gt;/ 下新建课件目录，命名为“课件名(作者)”。</li>
-          <li>放入 HTML、README.md、LICENSE，需要的话再加 assets/。</li>
-          <li>对照收录标准逐项自检，确认能打开、有交互、物理正确。</li>
-          <li>提交 PR，标题格式为“新增：&lt;知识点&gt; — &lt;课件名&gt; (&lt;作者&gt;)”。</li>
-          <li>等待志愿者审校，根据意见修改。</li>
-          <li>合并后自动进入索引，在线演示页下一次部署后可见。</li>
-        </ol>
-        <p class="project-intro" style="margin-top: 20px;">完整的图文教程和常见问题见仓库里的 <a href="https://github.com/miaoxin-technology-official/physics-demo-xinsheng-plan/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">CONTRIBUTING.md</a>。</p>
-      </div>
-    </section>
-
-    <section class="project-section alt">
-      <div class="wrap">
-        <p class="label">08 / AI 助手</p>
-        <h2>Issue 里的两个触发词。</h2>
-        <table class="project-table">
-          <thead><tr><th>触发词</th><th>能做什么</th><th>会不会改仓库</th></tr></thead>
-          <tbody>
-            <tr><td><code>@deepseek</code></td><td>回答问题；回答前会读仓库的 README / CONTRIBUTING，按仓库约定回答。</td><td>不会</td></tr>
-            <tr><td><code>@infer</code></td><td>规划、读文件、跑命令，可改文件、建分支、提交并开 PR。</td><td>会</td></tr>
-          </tbody>
-        </table>
-        <p class="project-intro" style="margin-top: 18px;">只是提问时请不要使用 @infer，因为那条通道会真的修改仓库。</p>
-      </div>
-    </section>
-
-    <section class="project-section">
-      <div class="wrap">
-        <p class="label">09 / 当前进展</p>
+        <p class="label">04 / 当前进展</p>
         <h2>2026 年启动，<br />目录和规则已经就绪。</h2>
         <ul class="project-list">
           <li>初中、高中分类目录结构已建立。</li>
@@ -1441,23 +1357,7 @@ index/
       </div>
     </section>
 
-    <section class="project-section alt">
-      <div class="wrap">
-        <p class="label">10 / 许可与边界</p>
-        <h2>版权归作者，<br />项目负责收录与分发。</h2>
-        <ul class="project-list">
-          <li>每个课件版权归原作者，贡献者需在课件 README.md 和 LICENSE 中声明许可，推荐 MIT 或 CC BY-SA 4.0。</li>
-          <li>项目自身的索引、脚本和文档使用 MIT License。</li>
-          <li>不接受反编译自 Flash 课件的素材、来源不明的图片音频、未经授权的教材插图。</li>
-        </ul>
-        <div class="project-links">
-          <a href="https://github.com/miaoxin-technology-official/physics-demo-xinsheng-plan" target="_blank" rel="noopener">GitHub 仓库</a>
-          <a href="https://github.com/miaoxin-technology-official/physics-demo-xinsheng-plan/blob/main/index/catalog.md" target="_blank" rel="noopener">课件目录</a>
-          <a href="https://github.com/miaoxin-technology-official/physics-demo-xinsheng-plan/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">贡献指南</a>
-          <a href="index.html#works">返回项目列表</a>
-        </div>
-      </div>
-    </section>
+    
   </main>
 
 <footer class="site-footer">
