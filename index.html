@@ -1294,19 +1294,40 @@ c13 33 31 94 41 135 40 170 211 393 352 460 35 17 79 40 96 51 22 14 72 27
             <div class="work-thumb work-thumb-physics">
               <span class="thumb-badge">2026</span>
               <svg class="work-chart work-chart-physics" viewBox="0 0 320 190" fill="none" aria-hidden="true">
-                <path d="M24 96h272" stroke="#e2d8f3" stroke-width="1.5" stroke-dasharray="3 7"/>
-                <path d="M160 28c-26 26-26 108 0 136 26-28 26-110 0-136Z" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
-                <circle cx="104" cy="96" r="3.5" fill="currentColor" fill-opacity=".6"/>
-                <circle cx="216" cy="96" r="3.5" fill="currentColor" fill-opacity=".6"/>
-                <path d="M56 96V52" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/>
-                <path d="M56 48l-6 12h12z" fill="#7c3aed"/>
-                <path d="M56 54h104" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <path d="M160 54 216 96l64 34" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M56 54 160 96l96 34" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
-                <path d="M256 96v44" stroke="#d946ef" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/>
-                <path d="M256 144l-6-12h12z" fill="#d946ef"/>
-                <text x="98" y="116" font-size="10" fill="#9b93ad" font-family="sans-serif">F</text>
-                <text x="210" y="116" font-size="10" fill="#9b93ad" font-family="sans-serif">F′</text>
+                <g>
+                  <rect x="68" y="3" width="84" height="84" rx="18" fill="currentColor" fill-opacity=".05" stroke="#e9dff8"/>
+                  <rect x="168" y="3" width="84" height="84" rx="18" fill="currentColor" fill-opacity=".05" stroke="#e9dff8"/>
+                  <rect x="68" y="103" width="84" height="84" rx="18" fill="currentColor" fill-opacity=".05" stroke="#e9dff8"/>
+                  <rect x="168" y="103" width="84" height="84" rx="18" fill="currentColor" fill-opacity=".05" stroke="#e9dff8"/>
+                </g>
+
+                <!-- 力学：单摆 -->
+                <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M96 18h28"/>
+                  <path d="M110 18v34"/>
+                  <circle cx="110" cy="58" r="6" fill="currentColor" stroke="none"/>
+                  <path d="M88 44c0 14 10 24 22 24s22-10 22-24" stroke-dasharray="3 5" opacity=".55"/>
+                </g>
+
+                <!-- 振动与波 -->
+                <path d="M182 45c6-16 14-16 20 0s14 16 20 0" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M182 57h40" stroke="currentColor" stroke-width="1.5" opacity=".35" stroke-dasharray="2 5"/>
+
+                <!-- 电与磁：闪电 -->
+                <path d="M114 118 101 143h11l-5 22 18-28h-11l5-19z" fill="currentColor" fill-opacity=".75"/>
+
+                <!-- 近代物理：原子 -->
+                <g stroke="currentColor" stroke-width="2">
+                  <ellipse cx="210" cy="145" rx="30" ry="11" transform="rotate(-30 210 145)"/>
+                  <ellipse cx="210" cy="145" rx="30" ry="11" transform="rotate(30 210 145)"/>
+                  <ellipse cx="210" cy="145" rx="30" ry="11" transform="rotate(90 210 145)"/>
+                </g>
+                <circle cx="210" cy="145" r="7" fill="currentColor" fill-opacity=".8"/>
+                <g fill="currentColor">
+                  <circle cx="236" cy="130" r="3.5"/>
+                  <circle cx="184" cy="160" r="3.5"/>
+                  <circle cx="210" cy="115" r="3.5"/>
+                </g>
               </svg>
             </div>
             <div class="work-body">
